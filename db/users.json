@@ -1,0 +1,43 @@
+[
+    {
+        
+        "name": "inomjon",
+        "age": 24,
+        "id" : 1
+    },
+    {
+        "username": "imomali",
+        "age": 18,
+        "email": "imomalimamatqulov31@gmail.com",
+        "id": 2
+    },
+    {
+        "username": "imomali",
+        "age": 18,
+        "email": "imomalimamatqulov31@gmail.com",
+        "id": 3
+    },
+    {
+        "username": "imomali",
+        "age": 18,
+        "email": "imomalimamatqulov31@gmail.com",
+        "id": 4
+    },
+    {
+        "username": "imomali",
+        "age": 18,
+        "email": "imomalimamatqulov31@gmail.com",
+        "id": 5
+    },
+    {
+        "username": "imomali",
+        "age": 18,
+        "email": "imomalimamatqulov31@gmail.com",
+        "id": 6
+    },
+    {
+        "name": "ronaldo",
+        "age": 41,
+        "id": 7
+    }
+]
